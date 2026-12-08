@@ -1,6 +1,16 @@
 # BookWorld for Codex
 
-Open this directory as a Codex project. Use these skills from its root:
+## Codex Browser
+
+Open or clone this repository in a Codex Browser session. From the repository root, ask:
+
+> Follow the Codex Browser workflow in AGENTS.md. Run fixtures/alice.md from scratch in alice-browser-check and report the artifact check.
+
+The current session runs the workflow using the repository's instructions and its available subagents. Python handles scaffolding and artifact checks.
+
+## Native Codex skills
+
+In a Codex runtime that exposes project-local skills, use these skills from the repository root:
 
 1. `$bookworld-init` to scaffold a data workspace.
 2. `$bookworld-world` to prepare a World.
