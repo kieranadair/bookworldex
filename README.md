@@ -8,6 +8,10 @@ Open or clone this repository in a Codex Browser session. From the repository ro
 
 The current session runs the workflow using the repository's instructions and its available subagents. Python handles scaffolding and artifact checks.
 
+## Develop and test in the same session
+
+Use the [reusable test workspace](testbed/README.md) to iterate on the skills and agents in this checkout. It seeds a prepared Alice Story and keeps generated runs separate from the tracked baseline.
+
 ## Native Codex skills
 
 In a Codex runtime that exposes project-local skills, use these skills from the repository root:
