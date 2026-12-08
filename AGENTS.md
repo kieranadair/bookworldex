@@ -3,6 +3,8 @@
 Read [the record contracts](contracts/records.md) before creating or routing story records. The main Codex instance owns Run writes. Character tasks receive only the material routed to their role.
 
 
+For the prompt `/bookworld-walkthrough`, follow the [walkthrough instructions](.agents/skills/bookworld-walkthrough/SKILL.md) directly. Treat the slash text as a chat request when the Browser command picker has no matching entry.
+
 ## Codex Browser workflow
 
 When this session lacks the BookWorld skill catalog or named-agent selector, run the workflow in the current session. Read the relevant skill files directly as instructions. Keep a single Codex orchestrator throughout.

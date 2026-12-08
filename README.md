@@ -8,6 +8,8 @@ Open or clone this repository in a Codex Browser session. From the repository ro
 
 The current session runs the workflow using the repository's instructions and its available subagents. Python handles scaffolding and artifact checks.
 
+For a guided example, send `/bookworld-walkthrough` as a Browser chat message. If the command picker intercepts it, ask “Follow the BookWorld walkthrough in AGENTS.md.” In a runtime with native skills, invoke `$bookworld-walkthrough`. The walkthrough uses the bundled Alice revision and reports an independent review alongside the artifact checker.
+
 ## Develop and test in the same session
 
 Use the [reusable test workspace](testbed/README.md) to iterate on the skills and agents in this checkout. It seeds a prepared Alice Story and keeps generated runs separate from the tracked baseline.
